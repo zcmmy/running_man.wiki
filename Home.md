@@ -2,7 +2,7 @@
 一个专注于校园跑腿需求托管的平台
 ## 立项
 
-[会议记录](https://github.com/zcmmy/running_man/wiki/%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
+[会议记录](https://github.com/zcmmy/running_man/blob/main/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95.md)
 
 [NABCD](https://github.com/zcmmy/running_man/wiki/NABCD)
 ## 项目原型
