@@ -7,4 +7,4 @@
 [NABCD](https://github.com/zcmmy/running_man/wiki/NABCD)
 ## 项目原型
 采用html简单描述了项目目标app的模型架构  
-[demo.html](url)
+[demo.html](https://zcmmy.github.io/running_man_demo/demo.html)
