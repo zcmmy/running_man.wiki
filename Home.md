@@ -2,5 +2,5 @@
 一个专注于校园跑腿需求托管的平台
 ## 立项
 
-[会议记录](https://github.com/zcmmy/running_man/wiki/New-Page)
+[会议记录](https://github.com/zcmmy/running_man/wiki/%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
 ## 项目原型
