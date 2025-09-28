@@ -5,4 +5,4 @@
   [NABCD](https://github.com/zcmmy/running_man/wiki/NABCD)
 
 ## 项目原型
-  [demo](url)
+  [demo](https://zcmmy.github.io/running_man_demo/demo.html)
