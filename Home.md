@@ -10,4 +10,4 @@
 [demo.html](https://zcmmy.github.io/running_man_demo/demo.html)
 
 ## 进度计划
-[进度计划]()
+[进度计划](https://github.com/zcmmy/running_man/blob/main/%E8%BF%9B%E5%BA%A6%E8%AE%A1%E5%88%92.md)
