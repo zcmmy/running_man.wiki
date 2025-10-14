@@ -8,3 +8,6 @@
 ## 项目原型
 采用html简单描述了项目目标app的模型架构  
 [demo.html](https://zcmmy.github.io/running_man_demo/demo.html)
+
+## 进度计划
+[进度计划]()
